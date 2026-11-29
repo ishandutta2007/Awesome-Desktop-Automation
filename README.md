@@ -56,6 +56,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 - **[n8n](https://github.com/n8n-io/n8n)** [![Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Open-source workflow automation with nodes for desktop and browser automation.
 
+- **[Orkas](https://github.com/Orkas-AI/Orkas)** — Open-source desktop app that coordinates specialist agents across local project files and lets supported CLI agents work in its task-scoped Browser.
 - **[Huginn](https://github.com/huginn/huginn)** [![Stars](https://img.shields.io/github/stars/huginn/huginn?style=social&color=white)](https://github.com/huginn/huginn/stargazers)  
   Open-source personal automation agent for desktop and web task orchestration.
 
